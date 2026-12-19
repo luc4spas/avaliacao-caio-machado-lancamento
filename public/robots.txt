@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /acesso
+Disallow: /entrar
+Disallow: /completar-perfil
+Disallow: /auth/
+
+Sitemap: https://avaliacao.centroeduc.com.br/sitemap.xml
